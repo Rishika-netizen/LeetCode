@@ -6,6 +6,7 @@
 | ------- | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Rishika-netizen/LeetCode/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0054-spiral-matrix](https://github.com/Rishika-netizen/LeetCode/tree/main/0054-spiral-matrix/) | Medium |
+| [0118-pascals-triangle](https://github.com/Rishika-netizen/LeetCode/tree/main/0118-pascals-triangle/) | Easy |
 | [0169-majority-element](https://github.com/Rishika-netizen/LeetCode/tree/main/0169-majority-element/) | Easy |
 | [0268-missing-number](https://github.com/Rishika-netizen/LeetCode/tree/main/0268-missing-number/) | Easy |
 | [0283-move-zeroes](https://github.com/Rishika-netizen/LeetCode/tree/main/0283-move-zeroes/) | Easy |
@@ -59,4 +60,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0054-spiral-matrix](https://github.com/Rishika-netizen/LeetCode/tree/main/0054-spiral-matrix/) | Medium |
+## Dynamic Programming
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0118-pascals-triangle](https://github.com/Rishika-netizen/LeetCode/tree/main/0118-pascals-triangle/) | Easy |
 <!---LeetCode Topics End-->
