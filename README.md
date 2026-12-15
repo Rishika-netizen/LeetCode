@@ -5,6 +5,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Rishika-netizen/LeetCode/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
+| [0048-rotate-image](https://github.com/Rishika-netizen/LeetCode/tree/main/0048-rotate-image/) | Medium |
 | [0054-spiral-matrix](https://github.com/Rishika-netizen/LeetCode/tree/main/0054-spiral-matrix/) | Medium |
 | [0118-pascals-triangle](https://github.com/Rishika-netizen/LeetCode/tree/main/0118-pascals-triangle/) | Easy |
 | [0169-majority-element](https://github.com/Rishika-netizen/LeetCode/tree/main/0169-majority-element/) | Easy |
@@ -25,6 +26,7 @@
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0048-rotate-image](https://github.com/Rishika-netizen/LeetCode/tree/main/0048-rotate-image/) | Medium |
 | [0268-missing-number](https://github.com/Rishika-netizen/LeetCode/tree/main/0268-missing-number/) | Easy |
 ## Binary Search
 | Problem Name | Difficulty |
@@ -59,6 +61,7 @@
 ## Matrix
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0048-rotate-image](https://github.com/Rishika-netizen/LeetCode/tree/main/0048-rotate-image/) | Medium |
 | [0054-spiral-matrix](https://github.com/Rishika-netizen/LeetCode/tree/main/0054-spiral-matrix/) | Medium |
 ## Dynamic Programming
 | Problem Name | Difficulty |
