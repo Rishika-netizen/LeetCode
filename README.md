@@ -12,6 +12,7 @@
 | [0054-spiral-matrix](https://github.com/Rishika-netizen/LeetCode/tree/main/0054-spiral-matrix/) | Medium |
 | [0073-set-matrix-zeroes](https://github.com/Rishika-netizen/LeetCode/tree/main/0073-set-matrix-zeroes/) | Medium |
 | [0075-sort-colors](https://github.com/Rishika-netizen/LeetCode/tree/main/0075-sort-colors/) | Medium |
+| [0088-merge-sorted-array](https://github.com/Rishika-netizen/LeetCode/tree/main/0088-merge-sorted-array/) | Easy |
 | [0118-pascals-triangle](https://github.com/Rishika-netizen/LeetCode/tree/main/0118-pascals-triangle/) | Easy |
 | [0169-majority-element](https://github.com/Rishika-netizen/LeetCode/tree/main/0169-majority-element/) | Easy |
 | [0229-majority-element-ii](https://github.com/Rishika-netizen/LeetCode/tree/main/0229-majority-element-ii/) | Medium |
@@ -26,6 +27,7 @@
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Rishika-netizen/LeetCode/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0031-next-permutation](https://github.com/Rishika-netizen/LeetCode/tree/main/0031-next-permutation/) | Medium |
 | [0075-sort-colors](https://github.com/Rishika-netizen/LeetCode/tree/main/0075-sort-colors/) | Medium |
+| [0088-merge-sorted-array](https://github.com/Rishika-netizen/LeetCode/tree/main/0088-merge-sorted-array/) | Easy |
 | [0283-move-zeroes](https://github.com/Rishika-netizen/LeetCode/tree/main/0283-move-zeroes/) | Easy |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Rishika-netizen/LeetCode/tree/main/2149-rearrange-array-elements-by-sign/) | Medium |
 ## Hash Table
@@ -54,6 +56,7 @@
 | ------- | ------- |
 | [0015-3sum](https://github.com/Rishika-netizen/LeetCode/tree/main/0015-3sum/) | Medium |
 | [0075-sort-colors](https://github.com/Rishika-netizen/LeetCode/tree/main/0075-sort-colors/) | Medium |
+| [0088-merge-sorted-array](https://github.com/Rishika-netizen/LeetCode/tree/main/0088-merge-sorted-array/) | Easy |
 | [0169-majority-element](https://github.com/Rishika-netizen/LeetCode/tree/main/0169-majority-element/) | Easy |
 | [0229-majority-element-ii](https://github.com/Rishika-netizen/LeetCode/tree/main/0229-majority-element-ii/) | Medium |
 | [0268-missing-number](https://github.com/Rishika-netizen/LeetCode/tree/main/0268-missing-number/) | Easy |
