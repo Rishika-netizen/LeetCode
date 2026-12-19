@@ -17,6 +17,7 @@
 | [0229-majority-element-ii](https://github.com/Rishika-netizen/LeetCode/tree/main/0229-majority-element-ii/) | Medium |
 | [0268-missing-number](https://github.com/Rishika-netizen/LeetCode/tree/main/0268-missing-number/) | Easy |
 | [0283-move-zeroes](https://github.com/Rishika-netizen/LeetCode/tree/main/0283-move-zeroes/) | Easy |
+| [0493-reverse-pairs](https://github.com/Rishika-netizen/LeetCode/tree/main/0493-reverse-pairs/) | Hard |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Rishika-netizen/LeetCode/tree/main/2149-rearrange-array-elements-by-sign/) | Medium |
 ## Two Pointers
 | Problem Name | Difficulty |
@@ -43,6 +44,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0268-missing-number](https://github.com/Rishika-netizen/LeetCode/tree/main/0268-missing-number/) | Easy |
+| [0493-reverse-pairs](https://github.com/Rishika-netizen/LeetCode/tree/main/0493-reverse-pairs/) | Hard |
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -60,6 +62,7 @@
 | ------- | ------- |
 | [0053-maximum-subarray](https://github.com/Rishika-netizen/LeetCode/tree/main/0053-maximum-subarray/) | Medium |
 | [0169-majority-element](https://github.com/Rishika-netizen/LeetCode/tree/main/0169-majority-element/) | Easy |
+| [0493-reverse-pairs](https://github.com/Rishika-netizen/LeetCode/tree/main/0493-reverse-pairs/) | Hard |
 ## Counting
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -94,4 +97,24 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0075-sort-colors](https://github.com/Rishika-netizen/LeetCode/tree/main/0075-sort-colors/) | Medium |
+## Binary Indexed Tree
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0493-reverse-pairs](https://github.com/Rishika-netizen/LeetCode/tree/main/0493-reverse-pairs/) | Hard |
+## Segment Tree
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0493-reverse-pairs](https://github.com/Rishika-netizen/LeetCode/tree/main/0493-reverse-pairs/) | Hard |
+## Merge Sort
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0493-reverse-pairs](https://github.com/Rishika-netizen/LeetCode/tree/main/0493-reverse-pairs/) | Hard |
+## Ordered Set
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0493-reverse-pairs](https://github.com/Rishika-netizen/LeetCode/tree/main/0493-reverse-pairs/) | Hard |
+## Treap
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0493-reverse-pairs](https://github.com/Rishika-netizen/LeetCode/tree/main/0493-reverse-pairs/) | Hard |
 <!---LeetCode Topics End-->
