@@ -24,6 +24,7 @@
 | [0268-missing-number](https://github.com/Rishika-netizen/LeetCode/tree/main/0268-missing-number/) | Easy |
 | [0283-move-zeroes](https://github.com/Rishika-netizen/LeetCode/tree/main/0283-move-zeroes/) | Easy |
 | [0493-reverse-pairs](https://github.com/Rishika-netizen/LeetCode/tree/main/0493-reverse-pairs/) | Hard |
+| [0540-single-element-in-a-sorted-array](https://github.com/Rishika-netizen/LeetCode/tree/main/0540-single-element-in-a-sorted-array/) | Medium |
 | [0704-binary-search](https://github.com/Rishika-netizen/LeetCode/tree/main/0704-binary-search/) | Easy |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Rishika-netizen/LeetCode/tree/main/2149-rearrange-array-elements-by-sign/) | Medium |
 ## Two Pointers
@@ -58,6 +59,7 @@
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Rishika-netizen/LeetCode/tree/main/0153-find-minimum-in-rotated-sorted-array/) | Medium |
 | [0268-missing-number](https://github.com/Rishika-netizen/LeetCode/tree/main/0268-missing-number/) | Easy |
 | [0493-reverse-pairs](https://github.com/Rishika-netizen/LeetCode/tree/main/0493-reverse-pairs/) | Hard |
+| [0540-single-element-in-a-sorted-array](https://github.com/Rishika-netizen/LeetCode/tree/main/0540-single-element-in-a-sorted-array/) | Medium |
 | [0704-binary-search](https://github.com/Rishika-netizen/LeetCode/tree/main/0704-binary-search/) | Easy |
 ## Bit Manipulation
 | Problem Name | Difficulty |
